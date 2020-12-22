@@ -1,1 +1,0 @@
-El Kewiña es un arbol de [[Peru]], [[Chile]], [[Bolivia]] y [[Argentina]]
