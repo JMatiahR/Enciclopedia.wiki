@@ -1,1 +1,0 @@
-La botánica estudia las plantas.

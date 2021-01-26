@@ -1,0 +1,43 @@
+La botánica estudia las plantas.
+
+=== Estudios de la Botánica ===
+
+{|
+!colspan="5"|Subestudios
+|-
+|[[botanica.vegetal|Botanica Vegetal]]
+|[[botanica.aplicada|Botanica Aplicada]]
+|[[botanica.marina|Botanica Marina]]
+|[[botanica.pura|Botanica Pura]]
+|[[botanica.sistematica|Botanica Sistematica]]
+|-
+|[[dendrologia|Dendrologia]]
+|[[ecologia.vegetal|Ecologia Vegetal]]
+|[[ficologia|Ficologia]]
+|[[ficologia.vegetal|Ficologia Vegetal]]
+|[[geobotanica|Geobotanica]]
+|-
+|[[histologia.vegetal|Histologia Vegetal]]
+|[[morfologia.vegetal|Morfologia Vegetal]]
+|[[paleobotanica|Paleobotanica]]
+|[[palinologia|Palinologia]]
+|[[sistematica.vegetal|Sistematica Vegetal]]
+|-
+!colspan="5"|Estudios relacionados
+|-
+|[[agricultura|Agricultura]]
+|[[agronomia|Agronomia]]
+|[[bioquimica|Bioquimica]]
+|[[fitoquimica|Fitoquimica]]
+|[[ecologia|Ecologia]]
+|-
+|[[etnobotanica|Etnobotanica]]
+|[[fitoterapia|Fitoteriapia]]
+|[[fitopatologia|Fitopatologia]]
+|[[fitosociologia|Fitosociologia]]
+|[[genetica|Genetica]]
+|-
+|[[horticultura|Horticultura]]
+|[[micologia|Micologia]]
+|colspan="3"|[[microbiologia|Microbiologia]]
+|}
