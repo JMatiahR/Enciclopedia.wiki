@@ -41,3 +41,14 @@ La botánica estudia las plantas.
 |[[micologia|Micologia]]
 |colspan="3"|[[microbiologia|Microbiologia]]
 |}
+
+=== Filotaxis ===
+
+Filotaxis significa el orden de las hojas.
+
+* <b>Alterna</b> significa que las hojas tienen una separación entre las hojas
+* <b>Opuesta</b> significa que las hojas tienen su pareja y su hoja espejo.
+* <b>Verticiladas</b> significa que las hojas tienen 3 hojas o mas.
+* <b>Decusadas</b> significa que las hojas tienen una forma de cruz desde arriba.
+
+<img src="https://i.pinimg.com/736x/ce/ef/5d/ceef5d7ea3b9c126d5e9079c9a718e31.jpg">
